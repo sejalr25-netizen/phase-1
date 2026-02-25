@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>feedback</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+    <h1>Student Profile & Course Portal</h1>
+    <h1>Submit Feedback</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="profile.html">Profile</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+        <li><a href="grades.html">Grades</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+    </ul>
+</nav>
+
+<form>
+    <label for="name">Name:</label><br>
+    <input type="text" id="name" placeholder="Your name"><br><br>
+
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" placeholder="Your email"><br><br>
+
+    <label>Rate this portal:</label><br>
+
+    <input type="radio" name="rating"> Excellent<br>
+    <input type="radio" name="rating"> Good<br>
+    <input type="radio" name="rating"> Average<br><br>
+
+    <label>What did you like about this portal?</label><br>
+    <input type="checkbox" name="like"> Design<br>
+    <input type="checkbox" name="like"> Easy to Use<br>
+    <input type="checkbox" name="like"> Course Content<br>
+    <input type="checkbox" name="like"> Layout & Colors<br><br>
+
+    <label for="feedback">Your Feedback:</label><br>
+    <textarea id="feedback" rows="5" cols="30"></textarea><br><br>
+
+    <label for="type">Feedback Type:</label><br>
+    <select id="type">
+        <option>Suggestion</option>
+        <option>Complaint</option>
+        <option>Appreciation</option>
+    </select><br><br>
+
+    <button type="submit">Submit</button>
+</form>
+<div class="btn-container">
+<button><a href="contact.html">Next</a></button>
+<button><a href="grades.html">Back </a></button>
+</div>
+<footer>
+   <p> © 2026 Student Portal.</p>
+</footer>
+
+</body>
+</html>
